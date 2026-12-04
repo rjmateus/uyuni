@@ -481,7 +481,7 @@ public class MenuTree {
     private MenuItem getUsersNode(Map<String, Boolean> adminRoles) {
         return new MenuItem("Users").withIcon("fa-users").withVisibility(adminRoles.get("org"))
             .addChild(new MenuItem("User List")
-                    .withDir("/rhn/users")
+                    .withDir("/rhn/users").withDir("/rhn/manager/users")
                     .withVisibility(adminRoles.get("org"))
                     .addChild(new MenuItem("users.nav.active").withPrimaryUrl("/rhn/users/ActiveList.do")
                             .withVisibility(adminRoles.get("org")))

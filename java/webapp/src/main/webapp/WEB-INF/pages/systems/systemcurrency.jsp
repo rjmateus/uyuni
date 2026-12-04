@@ -49,7 +49,7 @@ SPDX-License-Identifier: GPL-2.0-only
                            headerkey="systemlist.jsp.system"
                            sortattr="name" >
                     <rhn:icon type="header-system-physical" title="systemlist.jsp.nonvirt" />
-                    <c:out value="<a href=\"/rhn/systems/details/Overview.do?sid=${current.id}\">"  escapeXml="false" />
+                    <c:out value="<a href=\"/rhn/manager/systems/details/overview?sid=${current.id}\">"  escapeXml="false" />
                     <c:choose>
                         <c:when test="${empty current.name}">
                         <bean:message key="sdc.details.overview.unknown"/>

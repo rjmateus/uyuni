@@ -420,7 +420,7 @@ class CVEAudit extends Component<Props, State> {
               cell={(row, criteria) => {
                 const url =
                   this.state.resultType === TARGET_SERVER
-                    ? "/rhn/systems/details/Overview.do?sid=" + row.id
+                    ? "/rhn/manager/systems/details/overview?sid=" + row.id
                     : "/rhn/manager/cm/images#/overview/" + row.id;
                 return (
                   <a href={url}>

@@ -231,7 +231,7 @@ public class MinionController {
         String minionId = request.params("id");
         long id = MinionServerFactory.findByMinionId(minionId)
                 .map(MinionServer::getId).orElse(-1L);
-        response.redirect("/rhn/systems/details/Overview.do?sid=" + id);
+        response.redirect("/rhn/manager/systems/details/overview?sid=" + id);
         return "";
     }
 

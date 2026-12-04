@@ -174,7 +174,7 @@ class AccordionPathContent extends Component<PropsType, StateType> {
             <ul>
               {content?.knownSystems.map((s) => (
                 <li key={s.id + "_" + s.name}>
-                  <a href={"/rhn/systems/details/Overview.do?sid=" + s.id}>{s.name}</a>
+                  <a href={"/rhn/manager/systems/details/overview?sid=" + s.id}>{s.name}</a>
                 </li>
               ))}
             </ul>

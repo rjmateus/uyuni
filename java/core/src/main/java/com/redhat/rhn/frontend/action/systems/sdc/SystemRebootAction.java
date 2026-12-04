@@ -99,7 +99,7 @@ public class SystemRebootAction extends RhnAction {
                 createErrorMessage(request, "taskscheduler.down", StringUtils.EMPTY);
             }
 
-            // goes to sdc/overview.jsp
+            // goes to the system overview page
             params.put(RequestContext.SID, sid);
             forward = CONFIRM_FORWARD;
         }

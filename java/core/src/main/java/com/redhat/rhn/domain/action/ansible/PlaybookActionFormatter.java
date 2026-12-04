@@ -95,7 +95,7 @@ public class PlaybookActionFormatter extends ActionFormatter {
         for (Server s : inventoryServers.stream().sorted(Comparator.comparing(Server::getName)).toList()) {
             if (SystemManager.isAvailableToUser(user, s.getId())) {
                 result.add(
-                        "<a href=\"/rhn/systems/details/Overview.do?sid=" + s.getId() + "\">" + s.getName() + "</a>"
+                        "<a href=\"/rhn/manager/systems/details/overview?sid=" + s.getId() + "\">" + s.getName() + "</a>"
                 );
             }
         }

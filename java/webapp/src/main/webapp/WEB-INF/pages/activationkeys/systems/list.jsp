@@ -46,7 +46,7 @@ SPDX-License-Identifier: GPL-2.0-only
                            sortattr="name" filterattr="name">
                     <c:choose>
                         <c:when test = "${not empty requestScope.accessMap[current.id]}">
-                    <a href="/rhn/systems/details/Overview.do?sid=${current.id}">
+                    <a href="/rhn/manager/systems/details/overview?sid=${current.id}">
                         <c:out value="${current.name}" escapeXml="true" />
                     </a>
                         </c:when>

@@ -54,7 +54,7 @@ export function iconAndName(system: SystemOverview) {
 
   if (!DEPRECATED_unsafeEquals(system.id, null)) {
     return (
-      <a href={`/rhn/systems/details/Overview.do?sid=${system.id}`} className="js-spa">
+      <a href={`/rhn/manager/systems/details/overview?sid=${system.id}`} className="js-spa">
         {content}
       </a>
     );

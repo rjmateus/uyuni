@@ -30,7 +30,7 @@ SPDX-License-Identifier: GPL-2.0-only
 
   <c:otherwise>                                                                                                                         <!--  SANDBOX -->
         <bean:message key="deploy.jsp.sandbox-note1"
-                arg1="/rhn/systems/details/Overview.do?sid=${sid}"
+                arg1="/rhn/manager/systems/details/overview?sid=${sid}"
                 arg0="${system}"/>
 
         <c:set var="copyname" scope="request">

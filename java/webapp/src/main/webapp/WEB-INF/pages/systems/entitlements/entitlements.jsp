@@ -43,7 +43,7 @@ SPDX-License-Identifier: GPL-2.0-only
                 ${current.statusDisplay}
             </rhn:column>
             <rhn:column header="systemlist.jsp.system"
-                        url="/rhn/systems/details/Overview.do?sid=${current.id}">
+                        url="/rhn/manager/systems/details/overview?sid=${current.id}">
                 ${fn:escapeXml(current.serverName)}
             </rhn:column>
 

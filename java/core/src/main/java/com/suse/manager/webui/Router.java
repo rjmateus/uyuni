@@ -101,6 +101,8 @@ import com.suse.manager.webui.controllers.login.LoginController;
 import com.suse.manager.webui.controllers.maintenance.MaintenanceCalendarController;
 import com.suse.manager.webui.controllers.maintenance.MaintenanceController;
 import com.suse.manager.webui.controllers.maintenance.MaintenanceScheduleController;
+import com.suse.manager.webui.controllers.systems.SystemOverviewController;
+import com.suse.manager.webui.controllers.systems.SystemOverviewService;
 import com.suse.manager.webui.errors.NotFoundException;
 import com.suse.manager.webui.services.OidcAuthHandler;
 import com.suse.manager.webui.services.RbacRouteValidator;
@@ -198,6 +200,9 @@ public class Router implements SparkApplication {
         // Content Management Routes
         ContentManagementViewsController.initRoutes(jade);
         ContentManagementApiController.initRoutes();
+
+        // System details
+        new SystemOverviewController(new SystemOverviewService()).initRoutes(jade);
 
         // Channels
         ChannelsApiController.initRoutes();

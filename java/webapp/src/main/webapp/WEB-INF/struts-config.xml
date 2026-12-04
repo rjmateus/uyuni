@@ -2492,7 +2492,7 @@ SPDX-License-Identifier: GPL-2.0-only
         <forward name="default"
                  path="/WEB-INF/pages/systems/systemsearch.jsp"/>
         <forward name="single"
-                 path="/systems/details/Overview.do"
+                 path="/manager/systems/details/overview"
                  redirect="true" />
     </action>
 
@@ -2511,7 +2511,7 @@ SPDX-License-Identifier: GPL-2.0-only
             className="com.redhat.rhn.frontend.struts.RhnActionMapping">
         <set-property property="postRequiredIfSubmitted" value="true"/>
         <forward name="confirm" redirect="true"
-                 path="/systems/details/Overview.do" />
+                 path="/manager/systems/details/overview" />
         <forward name="default"
                  path="/WEB-INF/pages/systems/sdc/rebootsystem.jsp" />
     </action>
@@ -3120,19 +3120,11 @@ SPDX-License-Identifier: GPL-2.0-only
                   />
       </action>
 
-     <action path="/systems/details/Overview"
-             scope="request"
-             input="/WEB-INF/pages/systems/sdc/overview.jsp"
-             type="com.redhat.rhn.frontend.action.systems.sdc.SystemOverviewAction">
-             <forward name="default"
-                      path="/WEB-INF/pages/systems/sdc/overview.jsp" />
-     </action>
-
      <action path="/systems/details/AddToSSM"
              scope="request"
              type="com.redhat.rhn.frontend.action.systems.sdc.AddToSSMAction">
              <forward name="default"
-                      path="/systems/details/Overview.do"
+                      path="/manager/systems/details/overview"
                       redirect="true"/>
      </action>
 
@@ -3140,7 +3132,7 @@ SPDX-License-Identifier: GPL-2.0-only
              scope="request"
              type="com.redhat.rhn.frontend.action.systems.sdc.RemoveFromSSMAction">
              <forward name="default"
-                      path="/systems/details/Overview.do"
+                      path="/manager/systems/details/overview"
                       redirect="true"/>
      </action>
 
@@ -3155,7 +3147,7 @@ SPDX-License-Identifier: GPL-2.0-only
              <forward name="default"
                       path="/WEB-INF/pages/systems/sdc/details.jsp" />
              <forward name="success"
-                      path="/systems/details/Overview.do"
+                      path="/manager/systems/details/overview"
                       redirect="true" />
              <forward name="error"
                       path="/WEB-INF/pages/systems/sdc/details.jsp" />
@@ -7394,7 +7386,7 @@ SPDX-License-Identifier: GPL-2.0-only
                path="/WEB-INF/pages/systems/spmigration/spmigration-confirm.jsp" />
       <forward name="schedule"
                redirect="true"
-               path="/systems/details/Overview.do" />
+               path="/manager/systems/details/overview" />
     </action>
 
     <!-- Setup wizard -->

@@ -83,7 +83,7 @@ class VirtualHostManagerDetails extends Component<Props, State> {
                 header={t("Name")}
                 cell={(row) =>
                   row.type === "server" ? (
-                    <a href={"/rhn/systems/details/Overview.do?sid=" + row.id}>{row.name}</a>
+                    <a href={"/rhn/manager/systems/details/overview?sid=" + row.id}>{row.name}</a>
                   ) : (
                     row.name
                   )

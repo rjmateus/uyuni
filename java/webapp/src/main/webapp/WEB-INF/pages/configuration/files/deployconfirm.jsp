@@ -46,7 +46,7 @@ SPDX-License-Identifier: GPL-2.0-only
                 noDataText="deployconfirm.jsp.noSystems">
                 <rhn:listdisplay filterBy="globaldeploy.jsp.systemName">
                         <rhn:column header="globaldeploy.jsp.systemName-header"
-                                url="/rhn/systems/details/Overview.do?sid=${current.id}">
+                                url="/rhn/manager/systems/details/overview?sid=${current.id}">
                 ${current.name}
                 </rhn:column>
                 </rhn:listdisplay>

@@ -52,7 +52,7 @@ SPDX-License-Identifier: GPL-2.0-only
          sortattr="name">
             <c:choose>
                 <c:when test="${usrOrg.id == orgA.id}">
-                    <a href="/rhn/systems/details/Overview.do?sid=${current.id}"> ${current.name} </a>
+                    <a href="/rhn/manager/systems/details/overview?sid=${current.id}"> ${current.name} </a>
                 </c:when>
                 <c:otherwise>${current.name}</c:otherwise>
             </c:choose>
@@ -72,7 +72,7 @@ SPDX-License-Identifier: GPL-2.0-only
          sortattr="name">
             <c:choose>
                 <c:when test="${usrOrg.id == orgB.id}">
-                    <a href="/rhn/systems/details/Overview.do?sid=${current.id}"> ${current.name} </a>
+                    <a href="/rhn/manager/systems/details/overview?sid=${current.id}"> ${current.name} </a>
                 </c:when>
                 <c:otherwise>${current.name}</c:otherwise>
             </c:choose>

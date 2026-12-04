@@ -1,0 +1,12 @@
+include /templates/minion/minion-header.jade
+
+#system-overview
+
+script(type='text/javascript').
+    window.csrfToken = "#{csrf_token}";
+
+script(type='text/javascript').
+    spaImportReactPage('systems/details/system-overview')
+        .then(function (module) {
+            module.renderer('system-overview', !{overview}, !{messages})
+        });

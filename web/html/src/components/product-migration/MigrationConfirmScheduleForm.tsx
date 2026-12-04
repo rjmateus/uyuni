@@ -62,7 +62,7 @@ export const MigrationConfirmScheduleForm: FC<Props> = ({
               <ul>
                 {systemsData.map((system) => (
                   <li key={system.id}>
-                    <a href={`/rhn/systems/details/Overview.do?sid=${system.id}`} className="js-spa">
+                    <a href={`/rhn/manager/systems/details/overview?sid=${system.id}`} className="js-spa">
                       {system.name}
                     </a>
                   </li>

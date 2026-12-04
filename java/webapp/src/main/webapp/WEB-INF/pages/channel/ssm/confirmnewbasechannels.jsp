@@ -81,7 +81,7 @@ SPDX-License-Identifier: GPL-2.0-only
                         <br/>
                         <div id="sys-list-for-child-${current.oldChannelId}" style="display:none;">
                             <c:forEach items="${current.systemsAffected}" var="sys">
-                            <img src="/img/branch.gif"/> <a href="/rhn/systems/details/Overview.do?sid=${sys['id']}">${sys['name']}</a><br/>
+                            <img src="/img/branch.gif"/> <a href="/rhn/manager/systems/details/overview?sid=${sys['id']}">${sys['name']}</a><br/>
                             </c:forEach>
                         </div>
                         <a id="hide-sys-list-link-${current.oldChannelId}" style="display:none;" onclick="toggle_visibility('sys-list-for-child-${current.oldChannelId}');toggle_visibility('show-sys-list-link-${current.oldChannelId}');toggle_visibility('hide-sys-list-link-${current.oldChannelId}');">
@@ -133,7 +133,7 @@ SPDX-License-Identifier: GPL-2.0-only
                     <br/>
                     <div id="sys-list-for-child-${current.oldChannelId}" style="display:none;">
                         <c:forEach items="${current.systemsAffected}" var="sys">
-                        <img src="/img/branch.gif"/> <a href="/rhn/systems/details/Overview.do?sid=${sys['id']}">${sys['name']}</a><br/>
+                        <img src="/img/branch.gif"/> <a href="/rhn/manager/systems/details/overview?sid=${sys['id']}">${sys['name']}</a><br/>
                         </c:forEach>
                     </div>
                     <a id="hide-sys-list-link-${current.oldChannelId}" style="display:none;" onclick="toggle_visibility('sys-list-for-child-${current.oldChannelId}');toggle_visibility('show-sys-list-link-${current.oldChannelId}');toggle_visibility('hide-sys-list-link-${current.oldChannelId}');">

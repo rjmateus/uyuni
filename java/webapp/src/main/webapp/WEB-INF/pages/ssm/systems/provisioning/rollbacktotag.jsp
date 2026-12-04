@@ -34,7 +34,7 @@ SPDX-License-Identifier: GPL-2.0-only
       <rl:decorator name="PageSizeDecorator" />
 
       <rl:column headerkey="column.name">
-        <a href="/rhn/systems/details/Overview.do?sid=${current.id}"><c:out value="${current.server_name}" /></a>
+        <a href="/rhn/manager/systems/details/overview?sid=${current.id}"><c:out value="${current.server_name}" /></a>
       </rl:column>
       <rl:column headerkey="column.reason">
         <a href="/rhn/systems/details/history/snapshots/Index.do?sid=${current.id}&amp;ss_id=${current.snapshot_id}"><c:out value="${current.snapshot_reason}" /></a>

@@ -9,9 +9,9 @@ SPDX-License-Identifier: GPL-2.0-only
 
 <rhn-navi-tree label="system_detail" invisible="1" formvar="sid ss_id" title-depth="1"
     acl_mixins="com.redhat.rhn.common.security.acl.SystemAclHandler">
-  <rhn-tab name="Details" url="/rhn/systems/details/Overview.do" acl="authorized_for(systems.details)">
+  <rhn-tab name="Details" url="/rhn/manager/systems/details/overview" acl="authorized_for(systems.details)">
     <rhn-tab name="Overview" acl="authorized_for(systems.details.overview)">
-      <rhn-tab-url>/rhn/systems/details/Overview.do</rhn-tab-url>
+      <rhn-tab-url>/rhn/manager/systems/details/overview</rhn-tab-url>
       <rhn-tab-url>/rhn/systems/details/RebootSystem.do</rhn-tab-url>
     </rhn-tab>
     <rhn-tab name="Properties" url="/rhn/systems/details/Edit.do" acl="authorized_for(systems.details.overview, W)"/>

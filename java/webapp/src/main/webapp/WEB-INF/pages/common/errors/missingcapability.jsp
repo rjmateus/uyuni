@@ -19,7 +19,7 @@ SPDX-License-Identifier: GPL-2.0-only
 </h1>
 <p><bean:message key="missing_capabilities.jsp.title"/></p>
 <p><bean:message key="missing_capabilities.jsp.summary"
-                        arg0="/rhn/systems/details/Overview.do?sid=${error.server.id}"
+                        arg0="/rhn/manager/systems/details/overview?sid=${error.server.id}"
                         arg1="${error.server.name}"
                         arg2="${error.capability}"/></p>
 

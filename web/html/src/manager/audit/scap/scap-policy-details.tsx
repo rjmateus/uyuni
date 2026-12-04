@@ -221,7 +221,7 @@ const ScapPolicyDetails = ({ policyId, policyData }: { policyId: number; policyD
               <Column
                 columnKey="serverName"
                 header={t("System")}
-                cell={(row) => <a href={`/rhn/systems/details/Overview.do?sid=${row.sid}`}>{row.serverName}</a>}
+                cell={(row) => <a href={`/rhn/manager/systems/details/overview?sid=${row.sid}`}>{row.serverName}</a>}
               />
               <Column
                 columnKey="completed"

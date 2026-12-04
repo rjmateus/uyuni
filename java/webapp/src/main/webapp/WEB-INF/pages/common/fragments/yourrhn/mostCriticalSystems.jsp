@@ -26,7 +26,7 @@ SPDX-License-Identifier: GPL-2.0-only
                 <rl:column
                         headerkey="actions.jsp.system"
                         headerclass="row-2">
-                        <a class="js-spa" href="/rhn/systems/details/Overview.do?sid=${current.id}">
+                        <a class="js-spa" href="/rhn/manager/systems/details/overview?sid=${current.id}">
                         <c:out value="${current.serverName}"/></a>
                 </rl:column>
 

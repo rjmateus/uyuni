@@ -2431,14 +2431,14 @@ and try again.
         </context-group>
       </trans-unit>
       <trans-unit id="errata.schedule" xml:space="preserve">
-        <source>&lt;strong&gt;{0}&lt;/strong&gt; patch update has been &lt;a href="/rhn/systems/details/history/Pending.do?sid={2}"&gt;scheduled&lt;/a&gt; for &lt;a href="/rhn/systems/details/Overview.do?sid={2}"&gt;{1}&lt;/a&gt;.</source>
+        <source>&lt;strong&gt;{0}&lt;/strong&gt; patch update has been &lt;a href="/rhn/systems/details/history/Pending.do?sid={2}"&gt;scheduled&lt;/a&gt; for &lt;a href="/rhn/manager/systems/details/overview?sid={2}"&gt;{1}&lt;/a&gt;.</source>
         <context-group name="ctx">
           <context context-type="sourcefile">/rhn/systems/details/ErrataConfirm.do</context>
           <context context-type="paramnotes">1 errata update has been scheduled for workstation.</context>
         </context-group>
       </trans-unit>
       <trans-unit id="errata.schedule.plural" xml:space="preserve">
-        <source>&lt;strong&gt;{0}&lt;/strong&gt; patch updates have been &lt;a href="/rhn/systems/details/history/Pending.do?sid={2}"&gt;scheduled&lt;/a&gt; for &lt;a href="/rhn/systems/details/Overview.do?sid={2}"&gt;{1}&lt;/a&gt;.</source>
+        <source>&lt;strong&gt;{0}&lt;/strong&gt; patch updates have been &lt;a href="/rhn/systems/details/history/Pending.do?sid={2}"&gt;scheduled&lt;/a&gt; for &lt;a href="/rhn/manager/systems/details/overview?sid={2}"&gt;{1}&lt;/a&gt;.</source>
         <context-group name="ctx">
           <context context-type="sourcefile">/rhn/systems/details/ErrataConfirm.do</context>
           <context context-type="paramnotes">43 errata updates have been scheduled for workstation.</context>
@@ -3536,7 +3536,7 @@ user before attempting to deactivate their account.</source>
         </context-group>
       </trans-unit>
       <trans-unit id="message.packagerefresh" xml:space="preserve">
-        <source>You have successfully scheduled a &lt;a href="/rhn/systems/details/history/Pending.do?sid={1}"&gt;package profile refresh&lt;/a&gt; for &lt;a href="/rhn/systems/details/Overview.do?sid={1}"&gt;{2}&lt;/a&gt;.</source>
+        <source>You have successfully scheduled a &lt;a href="/rhn/systems/details/history/Pending.do?sid={1}"&gt;package profile refresh&lt;/a&gt; for &lt;a href="/rhn/manager/systems/details/overview?sid={1}"&gt;{2}&lt;/a&gt;.</source>
         <context-group name="ctx">
           <context context-type="sourcefile">/rhn/systems/details/packages/details/UpgradeConfirm.do</context>
           <context context-type="paramnotes">You have successfully scheduled a package profile refresh
@@ -6397,41 +6397,41 @@ Follow this url to see the full list of inactive systems:
       <trans-unit id="sdc.details.overview.notifications.disabled" xml:space="preserve">
         <source>E-mail notifications disabled globally</source>
         <context-group name="ctx">
-          <context context-type="sourcefile">/rhn/systems/details/Overview.do</context>
+          <context context-type="sourcefile">/rhn/manager/systems/details/overview</context>
           <context context-type="sourcefile">/rhn/systems/details/Edit.do</context>
         </context-group>
       </trans-unit>
       <trans-unit id="sdc.details.overview.lock.reason" xml:space="preserve">
         <source>Manually locked</source>
         <context-group name="ctx">
-          <context context-type="sourcefile">/rhn/systems/details/Overview.do</context>
+          <context context-type="sourcefile">/rhn/manager/systems/details/overview</context>
         </context-group>
       </trans-unit>
       <trans-unit id="sdc.details.overview.locked.alert" xml:space="preserve">
         <source>&lt;strong&gt;{0}&lt;/strong&gt; has been locked</source>
         <context-group name="ctx">
-          <context context-type="sourcefile">/rhn/systems/details/Overview.do</context>
+          <context context-type="sourcefile">/rhn/manager/systems/details/overview</context>
           <context context-type="paramnotes">{0} - name of a system ex: highwind</context>
         </context-group>
       </trans-unit>
       <trans-unit id="sdc.details.overview.unlocked.alert" xml:space="preserve">
         <source>&lt;strong&gt;{0}&lt;/strong&gt; has been unlocked</source>
         <context-group name="ctx">
-          <context context-type="sourcefile">/rhn/systems/details/Overview.do</context>
+          <context context-type="sourcefile">/rhn/manager/systems/details/overview</context>
           <context context-type="paramnotes">{0} - name of a system ex: highwind</context>
         </context-group>
       </trans-unit>
       <trans-unit id="sdc.details.overview.osa.status.pinged" xml:space="preserve">
         <source>&lt;strong&gt;{0}&lt;/strong&gt; has been pinged. OSA Status will be updated within the next minute.</source>
         <context-group name="ctx">
-          <context context-type="sourcefile">/rhn/systems/details/Overview.do</context>
+          <context context-type="sourcefile">/rhn/manager/systems/details/overview</context>
           <context context-type="paramnotes">{0} - name of a system ex: highwind</context>
         </context-group>
       </trans-unit>
       <trans-unit id="sdc.details.overview.applet.scheduled" xml:space="preserve">
         <source>RHN Applet @@PRODUCT_NAME@@ activation &lt;a href="{0}"&gt;scheduled&lt;/a&gt;</source>
         <context-group name="ctx">
-          <context context-type="sourcefile">/rhn/systems/details/Overview.do</context>
+          <context context-type="sourcefile">/rhn/manager/systems/details/overview</context>
           <context context-type="paramnotes">{0} - name of a system ex: highwind</context>
         </context-group>
       </trans-unit>
@@ -7602,13 +7602,13 @@ Follow this url to see the full list of inactive systems:
       <trans-unit id="system.entitle.multiplechannelswithpackage" xml:space="preserve">
         <source>Found multiple child channels with package: {0}. Please manually subscribe this system to the appropriate child channel.</source>
         <context-group name="ctx">
-          <context context-type="sourcefile">/rhn/systems/details/Overview.do</context>
+          <context context-type="sourcefile">/rhn/manager/systems/details/overview</context>
         </context-group>
       </trans-unit>
       <trans-unit id="system.entitle.alreadyentitled" xml:space="preserve">
         <source>The system already has the {0} system type.</source>
         <context-group name="ctx">
-          <context context-type="sourcefile">/rhn/systems/details/Overview.do</context>
+          <context context-type="sourcefile">/rhn/manager/systems/details/overview</context>
         </context-group>
       </trans-unit>
       <trans-unit id="system.migrate.user_no_perms" xml:space="preserve">
@@ -7638,13 +7638,13 @@ Follow this url to see the full list of inactive systems:
       <trans-unit id="system.entitle.invalid_addon_entitlement" xml:space="preserve">
         <source>Invalid add-on system type [{0}] provided. No such system type exists.</source>
         <context-group name="ctx">
-          <context context-type="sourcefile">/rhn/systems/details/Overview.do</context>
+          <context context-type="sourcefile">/rhn/manager/systems/details/overview</context>
         </context-group>
       </trans-unit>
       <trans-unit id="system.entitle.guestcantvirt" xml:space="preserve">
         <source>The system cannot have a Virtualization Host system type because it is a virtual guest.</source>
         <context-group name="ctx">
-          <context context-type="sourcefile">/rhn/systems/details/Overview.do</context>
+          <context context-type="sourcefile">/rhn/manager/systems/details/overview</context>
         </context-group>
       </trans-unit>
       <trans-unit id="system.invalidsystem" xml:space="preserve">
@@ -9362,43 +9362,43 @@ Alternatively, you will want to download &lt;strong&gt;Incremental Channel Conte
       <trans-unit id="system.entitle.added.peripheral_server" xml:space="preserve">
         <source>&lt;strong&gt;Peripheral server&lt;/strong&gt; type has been applied.</source>
         <context-group name="ctx">
-          <context context-type="sourcefile">/rhn/systems/details/Overview.do</context>
+          <context context-type="sourcefile">/rhn/manager/systems/details/overview</context>
         </context-group>
       </trans-unit>
       <trans-unit id="system.entitle.added.container_build_host" xml:space="preserve">
         <source>&lt;strong&gt;Container Build Host&lt;/strong&gt; type has been applied.&lt;br/&gt;&lt;strong&gt;Note:&lt;/strong&gt; This action will &lt;em&gt;not&lt;/em&gt; result in state application. To apply the state, either use the &lt;a href="/rhn/manager/systems/details/highstate?sid={0}"&gt;states page&lt;/a&gt; or run &lt;code class="text-info"&gt;state.highstate&lt;/code&gt; from the command line.</source>
         <context-group name="ctx">
-          <context context-type="sourcefile">/rhn/systems/details/Overview.do</context>
+          <context context-type="sourcefile">/rhn/manager/systems/details/overview</context>
         </context-group>
       </trans-unit>
       <trans-unit id="system.entitle.added.proxy_entitled" xml:space="preserve">
         <source>&lt;strong&gt;Proxy&lt;/strong&gt; type has been applied.&lt;br/&gt;&lt;strong&gt;Note:&lt;/strong&gt; This action will &lt;em&gt;not&lt;/em&gt; result in state application. To apply the state, either use the &lt;a href="/rhn/manager/systems/details/highstate?sid={0}"&gt;states page&lt;/a&gt; or run &lt;code class="text-info"&gt;state.highstate&lt;/code&gt; from the command line.</source>
         <context-group name="ctx">
-          <context context-type="sourcefile">/rhn/systems/details/Overview.do</context>
+          <context context-type="sourcefile">/rhn/manager/systems/details/overview</context>
         </context-group>
       </trans-unit>
       <trans-unit id="system.entitle.added.osimage_build_host" xml:space="preserve">
         <source>&lt;strong&gt;OS Image Build Host&lt;/strong&gt; type has been applied.&lt;br/&gt;&lt;strong&gt;Note:&lt;/strong&gt; This action will &lt;em&gt;not&lt;/em&gt; result in state application. To apply the state, either use the &lt;a href="/rhn/manager/systems/details/highstate?sid={0}"&gt;states page&lt;/a&gt; or run &lt;code class="text-info"&gt;state.highstate&lt;/code&gt; from the command line.</source>
         <context-group name="ctx">
-          <context context-type="sourcefile">/rhn/systems/details/Overview.do</context>
+          <context context-type="sourcefile">/rhn/manager/systems/details/overview</context>
         </context-group>
       </trans-unit>
       <trans-unit id="system.entitle.added.virtualization_host" xml:space="preserve">
         <source>Since you added a Virtualization system type to the system we also performed some extra steps to ensure your system will be able to manage virtual guests better. See &lt;a href="/docs/administration/virtualization.html"&gt;here&lt;/a&gt; for more info.</source>
         <context-group name="ctx">
-          <context context-type="sourcefile">/rhn/systems/details/Overview.do</context>
+          <context context-type="sourcefile">/rhn/manager/systems/details/overview</context>
         </context-group>
       </trans-unit>
       <trans-unit id="system.entitle.added.monitoring_entitled" xml:space="preserve">
         <source>&lt;strong&gt;Monitor this Host&lt;/strong&gt; type has been applied.&lt;br/&gt;&lt;strong&gt;Note:&lt;/strong&gt; Since you added the Monitoring system type we automatically assigned the Prometheus Exporters formula to the system. Please apply the &lt;a href="/rhn/manager/systems/details/highstate?sid={0}"&gt;Highstate&lt;/a&gt; in order to install and enable the Prometheus metrics exporters.&lt;br/&gt;&lt;strong&gt;Note:&lt;/strong&gt; Please make sure to open the &lt;a href="/docs/{1}/installation-and-upgrade/network-requirements.html#_external_client_ports" target="_blank">required network ports&lt;/a&gt; for all installed exporters.</source>
         <context-group name="ctx">
-          <context context-type="sourcefile">/rhn/systems/details/Overview.do</context>
+          <context context-type="sourcefile">/rhn/manager/systems/details/overview</context>
         </context-group>
       </trans-unit>
       <trans-unit id="system.entitle.added.ansible_control_node" xml:space="preserve">
         <source>&lt;strong&gt;Ansible Control Node&lt;/strong&gt; type has been applied.&lt;br/&gt;&lt;strong&gt;Note:&lt;/strong&gt; This action will &lt;em&gt;not&lt;/em&gt; result in state application. To apply the state, either use the &lt;a href="/rhn/manager/systems/details/highstate?sid={0}"&gt;states page&lt;/a&gt; or run &lt;code class="text-info"&gt;state.highstate&lt;/code&gt; from the command line.</source>
         <context-group name="ctx">
-          <context context-type="sourcefile">/rhn/systems/details/Overview.do</context>
+          <context context-type="sourcefile">/rhn/manager/systems/details/overview</context>
         </context-group>
       </trans-unit>
       <trans-unit id="ansible.invalid_path" xml:space="preserve">
@@ -9452,7 +9452,7 @@ Alternatively, you will want to download &lt;strong&gt;Incremental Channel Conte
       <trans-unit id="system.entitle.formula_error" xml:space="preserve">
         <source>There was a problem assigning the Prometheus Exporters formula.</source>
         <context-group name="ctx">
-          <context context-type="sourcefile">/rhn/systems/details/Overview.do</context>
+          <context context-type="sourcefile">/rhn/manager/systems/details/overview</context>
         </context-group>
       </trans-unit>
       <trans-unit id="Bootstrapping" xml:space="preserve">

@@ -95,7 +95,7 @@ public class SystemDetailsEditActionTest extends RhnPostMockStrutsTestCase {
         actionPerform();
         s = TestUtils.reload(s);
         verifyActionMessage("sdc.details.edit.propertieschanged");
-        testForwardPath("/systems/details/Overview.do?sid=" + s.getId());
+        testForwardPath("/manager/systems/details/overview?sid=" + s.getId());
         assertEquals("Augustus", s.getName());
         assertEquals("First Emperor", s.getDescription());
         assertEquals("Palatine Hill", s.getLocation().getAddress1());
@@ -239,7 +239,7 @@ public class SystemDetailsEditActionTest extends RhnPostMockStrutsTestCase {
         request.addParameter(RhnAction.SUBMITTED, Boolean.TRUE.toString());
         s = TestUtils.saveAndFlush(s);
         actionPerform();
-        testForwardPath("/systems/details/Overview.do?sid=" + s.getId());
+        testForwardPath("/manager/systems/details/overview?sid=" + s.getId());
         /* here we look the server back up since entitling a server involves
          * a stored procedure call
          */
@@ -277,7 +277,7 @@ public class SystemDetailsEditActionTest extends RhnPostMockStrutsTestCase {
         request.addParameter(RhnAction.SUBMITTED, Boolean.TRUE.toString());
         s = TestUtils.saveAndFlush(s);
         actionPerform();
-        testForwardPath("/systems/details/Overview.do?sid=" + s.getId());
+        testForwardPath("/manager/systems/details/overview?sid=" + s.getId());
         TestUtils.flushAndEvict(s);
         s = ServerFactory.lookupById(s.getId());
         i = s.getValidAddonEntitlementsForServer().iterator();

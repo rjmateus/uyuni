@@ -34,7 +34,7 @@ SPDX-License-Identifier: GPL-2.0-only
   <rhn:listdisplay set="${requestScope.set}" hiddenvars="${requestScope.newset}">
     <rhn:set value="${current.id}" disabled="${not current.selectable}"/>
     <rhn:column header="systemsadmined.jsp.name">
-      <a href="/rhn/systems/details/Overview.do?sid=${current.id}" class="js-spa">
+      <a href="/rhn/manager/systems/details/overview?sid=${current.id}" class="js-spa">
         <c:out value="${current.serverName}" escapeXml="true" />
       </a>
     </rhn:column>

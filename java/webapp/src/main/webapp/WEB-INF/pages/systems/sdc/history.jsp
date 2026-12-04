@@ -30,7 +30,7 @@ SPDX-License-Identifier: GPL-2.0-only
                     <bean:message key="system.event.history.headerPending" arg0="/rhn/systems/details/history/Pending.do?sid=${fn:escapeXml(param.sid)}" arg1="${fn:escapeXml(param.pendingActions)}" />
                     <c:if test="${param.isLocked == true}">
                         <br/>
-                        <bean:message key="system.event.history.locked" arg0="/rhn/systems/details/Overview.do?sid=${fn:escapeXml(param.sid)}" />
+                        <bean:message key="system.event.history.locked" arg0="/rhn/manager/systems/details/overview?sid=${fn:escapeXml(param.sid)}" />
                     </c:if>
                 </c:when>
                 <c:otherwise>

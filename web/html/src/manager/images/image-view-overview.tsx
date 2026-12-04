@@ -387,7 +387,7 @@ class ImageInfo extends Component<ImageInfoProps, ImageInfoState> {
               <td>Build Host:</td>
               {data.buildServer ? (
                 <td>
-                  <a href={"/rhn/systems/details/Overview.do?sid=" + data.buildServer.id}>{data.buildServer.name}</a>
+                  <a href={"/rhn/manager/systems/details/overview?sid=" + data.buildServer.id}>{data.buildServer.name}</a>
                 </td>
               ) : (
                 <td>-</td>

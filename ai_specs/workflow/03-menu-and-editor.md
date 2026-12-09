@@ -30,8 +30,8 @@ workflows and to view runs.
 ### React
 - Workflows list with search, create, edit, delete (delete shows the referencing
   schedules when blocked).
-- Editor: nested, indented list of step cards. Each card has the step kind selector,
-  kind options and three slots, "On success", "On failure" and "Always", each with
+- Editor: nested, indented list of step cards. Each card has the step kind selector
+  (Custom state or Reboot only; no Highstate), kind options and three slots, "On success", "On failure" and "Always", each with
   "Add step". Enforce in the UI: either Always or the success/failure pair, 20 steps,
   depth 10, state steps need at least one state. Custom state card reuses the existing
   states picker with the transactional checkbox and its hint text. Reboot card has the
@@ -51,7 +51,7 @@ workflows and to view runs.
 ## Tests
 - JUnit for the controller's authorization and flag behavior only.
 - Jest for the editor through visible behavior: add/remove steps, slot rules, caps,
-  picker excludes reboot states, transactional checkbox, validation messages. Prior art:
+  no Highstate kind offered, picker excludes reboot states, transactional checkbox, validation messages. Prior art:
   the recurring actions Jest test.
 
 ## Out of scope

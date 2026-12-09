@@ -17,11 +17,11 @@ migration under the schema upgrade "next" folder. Do not edit the generated
   created/modified, creator.
 - Step: id, workflow (FK, cascade on workflow delete), parent step (nullable FK),
   trigger (`success`, `failure`, `always`; null for the root), kind discriminator
-  (`highstate`, `custom_state`, `reboot`), position.
+  (`custom_state`, `reboot`), position.
   - Constraint: one child per (parent, trigger).
   - Application-level rule: a parent has either an `always` child or the
     success/failure pair.
-- Per-kind detail: highstate (test mode); custom state (test mode, use
+- Per-kind detail: custom state (test mode, use
   transactional update); reboot (only if needed).
 - Step state references: step, internal state or config channel (same shape idea
   as the recurring state config, but a separate table), position.
@@ -30,7 +30,7 @@ migration under the schema upgrade "next" folder. Do not edit the generated
   (JSON text), status (`running`, `succeeded`, `failed`, `cancelled`), failure
   reason, started, finished, triggering source (one-off user / recurring action id).
 - Run step: id, run, step path or snapshot step id, action (nullable FK), status
-  (`scheduled`, `running`, `succeeded`, `failed`, `failed_after_reboot`),
+  (`scheduled`, `running`, `succeeded`, `failed`),
   started, finished, message.
 - Recurring link (thin): a child table of the recurring action (rec_id PK/FK,
   workflow FK **without cascade**). The new recurring action type value is added

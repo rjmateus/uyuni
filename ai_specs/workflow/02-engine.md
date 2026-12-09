@@ -19,7 +19,7 @@ reaches a final state. No UI.
   manager and snapshot membership at call time.
 
 ### Scheduling a step
-- Highstate / Custom state: reuse the existing apply-states scheduling used by the
+- Custom state: reuse the existing apply-states scheduling used by the
   recurring job, honoring test mode and "use transactional update". Do not change
   transactional behavior.
 - Reboot: reuse the existing reboot action. For "only if needed", a reboot is
@@ -43,14 +43,11 @@ reaches a final state. No UI.
 - Resolution rules:
   - Final `COMPLETED` -> step succeeded; `FAILED` -> step failed.
   - Reboot step: resolves on its final state, which happens after the minion is back.
-  - Exception, Highstate only: a Highstate step on a transactional minion whose action
-    is still picked up and whose transactional history shows a pending reboot counts
-    as succeeded. When the action later reaches its final state and it failed, mark the
-    run step `failed_after_reboot` and the run `failed`. Do not undo branches already
-    taken. Custom state steps never get this exception.
+  - No early-success exception: a Custom state step on a transactional minion also
+    waits for its final state.
 - Next step: pick the child by trigger. `success` and `failure` per result; `always`
   regardless. No child -> run ends.
-- Run result: `failed` if any step failed (including `failed_after_reboot`) even when
+- Run result: `failed` if any step failed even when
   a failure child ran; otherwise `succeeded`. Failure/always children still run.
 - Branches not taken are never scheduled and have no run step rows.
 - Persist transitions in the same transaction as the status update.

@@ -70,7 +70,7 @@ SPDX-License-Identifier: GPL-2.0-only
                     <c:choose>
                         <c:when test="${current.locked > 0}">
                             <rhn:icon type="system-locked" />
-                            <a href="/rhn/systems/details/Overview.do?sid=${current.id}">${fn:escapeXml(current.name)}</a>
+                            <a href="/rhn/manager/systems/details/overview?sid=${current.id}">${fn:escapeXml(current.name)}</a>
                         </c:when>
                         <c:otherwise>
                             <%@ include file="/WEB-INF/pages/common/fragments/systems/system_list_fragment.jspf" %>

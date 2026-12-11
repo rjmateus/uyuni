@@ -39,7 +39,7 @@ const ActionLink = (props: LinkProps) => (
 );
 
 const SystemLink = (props: LinkProps) => (
-  <a href={"/rhn/systems/details/Overview.do?sid=" + props.id} className={props.className} {...targetProps(props)}>
+  <a href={"/rhn/manager/systems/details/overview?sid=" + props.id} className={props.className} {...targetProps(props)}>
     {props.children}
   </a>
 );

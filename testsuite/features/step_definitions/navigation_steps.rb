@@ -503,7 +503,7 @@ Given(/^I am on the Systems overview page of this "([^"]*)"(?: on (server|server
   switch_to_server(mgr_server)
   node = get_target(host)
   system_id = get_system_id(node, mgr_server: mgr_server)
-  overview_page = "/rhn/systems/details/Overview.do?sid=#{system_id}"
+  overview_page = "/rhn/manager/systems/details/overview?sid=#{system_id}"
   visit(overview_page)
   # An automated refresh from the software might return another page (race condition)
   # In that case, visit again the page

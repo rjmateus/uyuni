@@ -148,7 +148,7 @@ SPDX-License-Identifier: GPL-2.0-only
                                          disabled="${not current.selectable}"/>
 
                     <rl:column bound="false" sortable="true" sortattr="name" headerkey="systemsearch.jsp.systemname">
-                        <a href="/rhn/systems/details/Overview.do?sid=${current.id}">
+                        <a href="/rhn/manager/systems/details/overview?sid=${current.id}">
                             <rhn:highlight tag="strong" text="${search_string}">
                                 <c:out value="${current.serverName}" escapeXml="true"/>
                             </rhn:highlight>

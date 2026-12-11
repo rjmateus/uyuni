@@ -40,7 +40,7 @@ import jakarta.servlet.http.HttpServletRequest;
 import jakarta.servlet.http.HttpServletResponse;
 
 /**
- * SystemOverviewAction
+ * AddToSSMAction
  */
 public class AddToSSMAction extends RhnAction {
 

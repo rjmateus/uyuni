@@ -42,7 +42,7 @@ SPDX-License-Identifier: GPL-2.0-only
                          button="targetsystems.jsp.subscribe">
                                 <rhn:set value="${current.id}"/>
                                 <rhn:column header="system.common.systemName"
-                                        url="/rhn/systems/details/Overview.do?sid=${current.id}">
+                                        url="/rhn/manager/systems/details/overview?sid=${current.id}">
                                         <rhn:icon type="header-system-physical" />
                                         <c:out value="${current.name}" escapeXml="true" />
                         </rhn:column>

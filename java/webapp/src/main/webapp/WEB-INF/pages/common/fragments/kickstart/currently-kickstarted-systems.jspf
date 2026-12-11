@@ -18,7 +18,7 @@ SPDX-License-Identifier: GPL-2.0-only
                                 headerclass="thin-column">
 
             <c:if test="${not current.isBareMetal}">
-               <a class="js-spa" href="/rhn/systems/details/Overview.do?sid=${current.serverId}">
+               <a class="js-spa" href="/rhn/manager/systems/details/overview?sid=${current.serverId}">
                     <c:out value="${current.serverName}" escapeXml="true"/>
                </a>
                 </c:if>

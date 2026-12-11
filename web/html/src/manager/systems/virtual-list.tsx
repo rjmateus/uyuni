@@ -79,7 +79,7 @@ export function VirtualSystems(props: Props) {
           comparator={Utils.sortByText}
           header={t("Virtual Host")}
           cell={(item) => {
-            return <a href={`/rhn/systems/details/Overview.do?sid=${item.hostSystemId}`}>{item.hostServerName}</a>;
+            return <a href={`/rhn/manager/systems/details/overview?sid=${item.hostSystemId}`}>{item.hostServerName}</a>;
           }}
         />
         <Column
@@ -88,7 +88,7 @@ export function VirtualSystems(props: Props) {
           header={t("Virtual System")}
           cell={(item) => {
             if (!DEPRECATED_unsafeEquals(item.systemId, null)) {
-              return <a href={`/rhn/systems/details/Overview.do?sid=${item.systemId}`}>{item.name}</a>;
+              return <a href={`/rhn/manager/systems/details/overview?sid=${item.systemId}`}>{item.name}</a>;
             }
             return item.name;
           }}

@@ -1,0 +1,12 @@
+include /templates/common.jade
+
+#account-deactivation
+
+script(type='text/javascript').
+    window.csrfToken = "#{csrf_token}";
+
+script(type='text/javascript').
+    spaImportReactPage('account/account-deactivation')
+        .then(function (module) {
+            module.renderer('account-deactivation', !{productName})
+        });

@@ -11,7 +11,7 @@ SPDX-License-Identifier: GPL-2.0-only
 <%@ taglib uri="jakarta.tags.functions" prefix="fn" %>
 
 <rhn:column header="system.common.systemName"
-            url="/rhn/systems/details/Overview.do?sid=${current.id}">
+            url="/rhn/manager/systems/details/overview?sid=${current.id}">
   <rhn:icon type="header-system" />
   ${fn:escapeXml(current.name)}
 </rhn:column>

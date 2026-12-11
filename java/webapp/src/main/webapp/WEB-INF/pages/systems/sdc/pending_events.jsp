@@ -27,7 +27,7 @@ SPDX-License-Identifier: GPL-2.0-only
       <bean:message key="system.event.pending.headerPending" />
       <c:if test="${param.isLocked == true}">
         <br/>
-        <bean:message key="system.event.history.locked" arg0="/rhn/systems/details/Overview.do?sid=${param.sid}" />
+        <bean:message key="system.event.history.locked" arg0="/rhn/manager/systems/details/overview?sid=${param.sid}" />
       </c:if>
     </c:when>
   </c:choose>

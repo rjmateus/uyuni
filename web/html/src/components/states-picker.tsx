@@ -610,7 +610,7 @@ class ExecuteStatesButton extends Component<ExecuteStatesProps> {
           header={t("System Name")}
           cell={(row) => {
             return (
-              <a href={`/rhn/systems/details/Overview.do?sid=${row.id}`} className="js-spa">
+              <a href={`/rhn/manager/systems/details/overview?sid=${row.id}`} className="js-spa">
                 {row.name}
               </a>
             );

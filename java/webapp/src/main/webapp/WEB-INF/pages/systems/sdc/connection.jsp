@@ -36,7 +36,7 @@ SPDX-License-Identifier: GPL-2.0-only
         </rhn:column>
 
         <rhn:column header="row.hostname">
-          <a href="/rhn/systems/details/Overview.do?sid=${current.id}"> ${fn:escapeXml(current.hostname)} </a>
+          <a href="/rhn/manager/systems/details/overview?sid=${current.id}"> ${fn:escapeXml(current.hostname)} </a>
         </rhn:column>
 
         <rhn:column header="systemlist.jsp.entitlement">

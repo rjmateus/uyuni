@@ -5,5 +5,7 @@
  */
 
 export default {
+  "account/addresses": () => import("./Addresses/addresses.renderer"),
+  "account/edit-address": () => import("./EditAddress/edit-address.renderer"),
   "account/user-details": () => import("./UserDetails/user-details.renderer"),
 };
